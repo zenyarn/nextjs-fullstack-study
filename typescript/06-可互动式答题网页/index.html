@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TypeScript 学习测试系统</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="assets/css/animations.css">
+</head>
+<body>
+    <!-- 背景装饰 - 增强版 -->
+    <div class="bg-decoration">
+        <div class="bg-circle bg-circle-1"></div>
+        <div class="bg-circle bg-circle-2"></div>
+        <div class="bg-circle bg-circle-3"></div>
+        <div class="bg-circle bg-circle-4"></div>
+        <div class="bg-circle bg-circle-5"></div>
+        <div class="bg-circle bg-circle-6"></div>
+    </div>
+
+    <!-- 主页容器 -->
+    <div id="home-container" class="container">
+        <!-- 主页面 -->
+        <div id="home-page">
+            <!-- 头部区域 -->
+            <div class="header">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo-icon">
+                        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h1 class="main-title animate-fade-in-up">TypeScript 学习路线</h1>
+                </div>
+                <p class="subtitle animate-fade-in-up animate-delay-200">通过互动答题系统掌握 TypeScript 核心知识，提升编程技能</p>
+                <div class="stats-preview animate-fade-in-up animate-delay-400">
+                    <div class="stat-preview">
+                        <span class="stat-number count-up">250+</span>
+                        <span class="stat-text">精选题目</span>
+                    </div>
+                    <div class="stat-preview">
+                        <span class="stat-number count-up">5</span>
+                        <span class="stat-text">学习阶段</span>
+                    </div>
+                    <div class="stat-preview">
+                        <span class="stat-number count-up">100%</span>
+                        <span class="stat-text">实战导向</span>
+                    </div>
+                </div>
+            </div>
+            </div>
+
+            <!-- 主要内容区域 -->
+            <div class="intro-section">
+                <h2 class="section-title">学习路线概览</h2>
+                <p class="section-description">本课程采用渐进式学习方法，分为6个核心阶段，每个阶段包含精心设计的题目，帮助你系统性地掌握TypeScript从基础到实战的全部知识。</p>
+            </div>
+
+            <!-- 阶段选择区域 -->
+            <div class="stages-container">
+                <div class="stages-grid">
+                    <div class="stage-card card-animated animate-fade-in-up animate-delay-100" onclick="startStage(1)" data-stage="beginner">
+                        <div class="stage-header">
+                            <div class="stage-icon basics-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M6.5 2H20V22H6.5A2.5 2.5 0 0 1 4 19.5V4.5A2.5 2.5 0 0 1 6.5 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stage-number">01</div>
+                        </div>
+                        <div class="stage-content">
+                            <h3 class="stage-title">零基础入门</h3>
+                            <p class="stage-description">掌握TypeScript的基础语法，包括变量声明、基本类型、函数定义等核心概念</p>
+                            <div class="stage-topics">
+                                <span class="topic-tag">变量声明</span>
+                                <span class="topic-tag">基本类型</span>
+                                <span class="topic-tag">函数</span>
+                            </div>
+                        </div>
+                        <div class="stage-footer">
+                            <div class="stage-info">
+                                <span class="question-count">50题</span>
+                                <span class="difficulty entry">入门</span>
+                            </div>
+                            <div class="stage-progress">
+                                <div class="progress-bar-mini">
+                                    <div class="progress-fill-mini" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card card-animated animate-fade-in-up animate-delay-200" onclick="startStage(2)" data-stage="intermediate">
+                        <div class="stage-header">
+                            <div class="stage-icon advanced-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stage-number">02</div>
+                        </div>
+                        <div class="stage-content">
+                            <h3 class="stage-title">中级进阶</h3>
+                            <p class="stage-description">深入学习函数、对象与高级类型系统，掌握TypeScript的核心概念</p>
+                            <div class="stage-topics">
+                                <span class="topic-tag">函数</span>
+                                <span class="topic-tag">对象</span>
+                                <span class="topic-tag">类型系统</span>
+                            </div>
+                        </div>
+                        <div class="stage-footer">
+                            <div class="stage-info">
+                                <span class="question-count">50题</span>
+                                <span class="difficulty intermediate">进阶</span>
+                            </div>
+                            <div class="stage-progress">
+                                <div class="progress-bar-mini">
+                                    <div class="progress-fill-mini" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card card-animated animate-fade-in-up animate-delay-300" onclick="startStage(3)" data-stage="advanced">
+                        <div class="stage-header">
+                            <div class="stage-icon generics-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                    <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                    <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stage-number">03</div>
+                        </div>
+                        <div class="stage-content">
+                            <h3 class="stage-title">高级特性</h3>
+                            <p class="stage-description">深入学习接口、类、模块、命名空间等TypeScript高级特性和面向对象编程</p>
+                            <div class="stage-topics">
+                                <span class="topic-tag">接口</span>
+                                <span class="topic-tag">类</span>
+                                <span class="topic-tag">模块</span>
+                            </div>
+                        </div>
+                        <div class="stage-footer">
+                            <div class="stage-info">
+                                <span class="question-count">50题</span>
+                                <span class="difficulty advanced">中级</span>
+                            </div>
+                            <div class="stage-progress">
+                                <div class="progress-bar-mini">
+                                    <div class="progress-fill-mini" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card card-animated animate-fade-in-up animate-delay-400" onclick="startStage(4)" data-stage="practical">
+                        <div class="stage-header">
+                            <div class="stage-icon decorators-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M12 2L13.09 8.26L20 9L13.09 9.74L12 16L10.91 9.74L4 9L10.91 8.26L12 2Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                                </svg>
+                            </div>
+                            <div class="stage-number">04</div>
+                        </div>
+                        <div class="stage-content">
+                            <h3 class="stage-title">实战应用</h3>
+                            <p class="stage-description">学习框架集成与实际项目开发，掌握类装饰器、方法装饰器、属性装饰器等元编程技术</p>
+                            <div class="stage-topics">
+                                <span class="topic-tag">类装饰器</span>
+                                <span class="topic-tag">方法装饰器</span>
+                                <span class="topic-tag">属性装饰器</span>
+                            </div>
+                        </div>
+                        <div class="stage-footer">
+                            <div class="stage-info">
+                                <span class="question-count">50题</span>
+                                <span class="difficulty expert">高级</span>
+                            </div>
+                            <div class="stage-progress">
+                                <div class="progress-bar-mini">
+                                    <div class="progress-fill-mini" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="stage-card card-animated animate-fade-in-up animate-delay-500" onclick="startStage(5)" data-stage="interview">
+                        <div class="stage-header">
+                            <div class="stage-icon project-icon">
+                                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    <path d="M21 12C21 16.9706 16.9706 21 12 21C7.02944 21 3 16.9706 3 12C3 7.02944 7.02944 3 12 3C16.9706 3 21 7.02944 21 12Z" stroke="currentColor" stroke-width="2"/>
+                                </svg>
+                            </div>
+                            <div class="stage-number">05</div>
+                        </div>
+                        <div class="stage-content">
+                            <h3 class="stage-title">面试题库</h3>
+                            <p class="stage-description">精选常见面试题与解题思路，帮助你在面试中脱颖而出</p>
+                            <div class="stage-topics">
+                                <span class="topic-tag">面试题</span>
+                                <span class="topic-tag">解题思路</span>
+                                <span class="topic-tag">实战技巧</span>
+                            </div>
+                        </div>
+                        <div class="stage-footer">
+                            <div class="stage-info">
+                                <span class="question-count">50题</span>
+                                <span class="difficulty practical">实战</span>
+                            </div>
+                            <div class="stage-progress">
+                                <div class="progress-bar-mini">
+                                    <div class="progress-fill-mini" style="width: 0%"></div>
+                                </div>
+                                <span class="progress-text">0%</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    
+                </div>
+            </div>
+
+            <div class="features-section">
+                <h2 class="section-title">学习特色</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 11H15M9 15H15M17 21L12 16L7 21V5A2 2 0 0 1 9 3H15A2 2 0 0 1 17 5V21Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>系统化学习</h3>
+                        <p>从基础到实战，循序渐进的学习路径</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>即时反馈</h3>
+                        <p>每道题目都有详细解析和学习建议</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M16 4H18A2 2 0 0 1 20 6V18A2 2 0 0 1 18 20H6A2 2 0 0 1 4 18V6A2 2 0 0 1 6 4H8M15 2V6H9V2H15Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>实战导向</h3>
+                        <p>结合真实项目场景的题目设计</p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- 页脚区域 -->
+            <div class="footer">
+            <div class="footer-content">
+                <p>&copy; 2024 TypeScript 学习路线. 专为TypeScript学习者精心设计.</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">使用指南</a>
+                    <a href="#" class="footer-link">学习建议</a>
+                    <a href="#" class="footer-link">反馈建议</a>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 答题界面容器 -->
+    <div id="quiz-container" class="quiz-container" style="display: none;">
+        <!-- 答题页面 -->
+        <div id="quiz-page" class="quiz-page">
+            <!-- 答题页面头部 -->
+            <div class="quiz-header">
+                <div class="quiz-nav">
+                    <button class="nav-btn" onclick="goHome()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                        </svg>
+                        返回主页
+                    </button>
+                    <div class="quiz-timer">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M15,1H9V3H15M11,14H13V8H11M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20Z"/>
+                        </svg>
+                        <span id="timer">00:00</span>
+                    </div>
+                </div>
+                
+                <div class="progress-section">
+                    <div class="progress-info">
+                        <span class="progress-text">第 <span id="current-question">1</span> 题 / 共 <span id="total-questions">50</span> 题</span>
+                        <span class="progress-percentage"><span id="progress-percentage">2%</span> 完成</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progress-fill"></div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <!-- 题目内容 -->
+            <div class="quiz-content">
+                <div class="question-section">
+                    <div class="question-meta">
+                        <span class="difficulty-badge" id="question-difficulty">入门</span>
+                        <span class="category-badge" id="question-category">基础语法</span>
+                    </div>
+                    <h2 class="question-title" id="question-text"></h2>
+                    <div class="question-description" id="question-description"></div>
+                    <div class="code-container" id="code-container" style="display: none;">
+                        <div class="code-header">
+                            <span class="code-language">TypeScript</span>
+                            <button class="code-copy-btn" onclick="copyCode()">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M16 1H4c-1.1 0-2 .9-2 2v14h2V3h12V1zm3 4H8c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h11c1.1 0 2-.9 2-2V7c0-1.1-.9-2-2-2zm0 16H8V7h11v14z"/>
+                                </svg>
+                            </button>
+                        </div>
+                        <pre><code id="question-code"></code></pre>
+                    </div>
+                </div>
+                
+                <div class="options-container" id="options-container"></div>
+            </div>
+
+            
+            <!-- 底部导航 -->
+            <div class="quiz-footer">
+                <div class="navigation-buttons">
+                    <button class="nav-button secondary" id="prev-btn" onclick="previousQuestion()" disabled>
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                        </svg>
+                        上一题
+                    </button>
+                    
+                    <div class="question-nav-dots" id="question-dots"></div>
+                    
+                    <button class="nav-button primary" id="next-btn" onclick="nextQuestion()">
+                        下一题
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M4 11v2h12.17l-5.59 5.59L12 20l8-8-8-8-1.41 1.41L16.17 11H4z"/>
+                        </svg>
+                    </button>
+                    
+                    <button class="nav-button submit" id="submit-btn" onclick="submitQuiz()" style="display: none;">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                        </svg>
+                        提交答案
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 结果页面容器 -->
+    <div id="result-container" class="result-container" style="display: none;">
+        <!-- 结果页面 -->
+        <div id="results-page" class="results-page">
+            <!-- 结果页面头部 -->
+            <div class="result-header">
+                <h1 class="result-title">测试完成！</h1>
+                <p class="result-subtitle">恭喜您完成了本阶段的学习测试</p>
+            </div>
+            
+            <div class="result-content">
+                <!-- 分数展示区域 -->
+                <div class="score-section">
+                    <div class="score-circle">
+                        <svg class="progress-ring" width="200" height="200">
+                            <circle class="progress-ring-circle" stroke="#e2e8f0" stroke-width="8" fill="transparent" r="70" cx="100" cy="100"/>
+                            <circle class="progress-ring-circle" stroke="#667eea" stroke-width="8" fill="transparent" r="70" cx="100" cy="100" id="score-circle"/>
+                        </svg>
+                        <div class="score-content">
+                            <span class="score-number" id="final-score">85%</span>
+                            <span class="score-label">总分</span>
+                        </div>
+                    </div>
+                    
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon accuracy">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                            </div>
+                            <span class="stat-value" id="correct-count">42</span>
+                            <span class="stat-label">正确题数</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon time">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M15,1H9V3H15M11,14H13V8H11M19.03,7.39L20.45,5.97C20,5.46 19.55,5 19.04,4.56L17.62,6C16.07,4.74 14.12,4 12,4A9,9 0 0,0 3,13A9,9 0 0,0 12,22C17,22 21,17.97 21,13C21,10.88 20.26,8.93 19.03,7.39M12,20A7,7 0 0,1 5,13A7,7 0 0,1 12,6A7,7 0 0,1 19,13A7,7 0 0,1 12,20Z"/>
+                                </svg>
+                            </div>
+                            <span class="stat-value" id="time-taken">15:30</span>
+                            <span class="stat-label">用时</span>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-icon speed">
+                                <svg viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M13,2.05V5.08C16.39,5.57 19,8.47 19,12C19,12.9 18.82,13.75 18.5,14.54L21.12,16.07C21.68,14.83 22,13.45 22,12C22,6.82 18.05,2.55 13,2.05M12,19A7,7 0 0,1 5,12C5,8.47 7.61,5.57 11,5.08V2.05C5.94,2.55 2,6.81 2,12A10,10 0 0,0 12,22C15.3,22 18.23,20.39 20.07,17.93L17.45,16.4C16.17,18.03 14.21,19 12,19Z"/>
+                                </svg>
+                            </div>
+                            <span class="stat-value" id="avg-time">18.6s</span>
+                            <span class="stat-label">平均用时</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 等级评定区域 -->
+                <div class="grade-section">
+                    <div class="grade-badge">
+                        <h2 class="grade-title" id="grade-title">优秀</h2>
+                        <div class="grade-stars" id="grade-stars">
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star filled">★</span>
+                            <span class="star">★</span>
+                        </div>
+                    </div>
+                    <p class="grade-description" id="grade-description">
+                        您在本阶段的表现非常出色！已经很好地掌握了相关知识点，可以继续挑战下一个阶段。
+                    </p>
+                </div>
+                
+                <!-- 详细结果区域 -->
+                <div class="detailed-results-section">
+                    <div class="section-header">
+                        <h3>详细结果</h3>
+                        <div class="toggle-buttons">
+                            <button class="toggle-btn active" onclick="showResults('all')">全部</button>
+                            <button class="toggle-btn" onclick="showResults('correct')">正确</button>
+                            <button class="toggle-btn" onclick="showResults('incorrect')">错误</button>
+                        </div>
+                    </div>
+                    <div class="detailed-results" id="detailed-results">
+                        <!-- 详细结果将通过JavaScript动态生成 -->
+                    </div>
+                </div>
+            </div>
+            
+            <!-- 结果页面底部 -->
+            <div class="result-footer">
+                <div class="action-buttons">
+                    <button class="action-button secondary" onclick="reviewQuestions()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        复习错题
+                    </button>
+                    <button class="action-button primary" onclick="goHome()">
+                        <svg viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/>
+                        </svg>
+                        返回主页
+                    </button>
+                </div>
+            </div>
+        </div>
+        
+        <header class="result-header">
+            <h2 class="result-title">答题结果</h2>
+            <p class="result-subtitle">恭喜完成本阶段的学习测试！</p>
+        </header>
+
+        <main class="result-content">
+            <div class="score-section">
+                <div class="score-circle">
+                    <svg class="progress-ring" width="160" height="160">
+                        <circle class="progress-ring-bg" stroke="#f0f0f0" stroke-width="12" fill="transparent" r="70" cx="80" cy="80"/>
+                        <circle class="progress-ring-circle" stroke="#4CAF50" stroke-width="12" fill="transparent" r="70" cx="80" cy="80"/>
+                    </svg>
+                    <div class="score-content">
+                        <span id="final-score" class="score-number">45/50</span>
+                        <span class="score-label">分数</span>
+                    </div>
+                </div>
+                
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-icon accuracy">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M9 12L11 14L15 10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                        </div>
+                        <span class="stat-value" id="accuracy-rate">90%</span>
+                        <span class="stat-label">准确率</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon time">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2"/>
+                                <path d="M12 6V12L16 14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="stat-value" id="time-taken">15分30秒</span>
+                        <span class="stat-label">用时</span>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon speed">
+                            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M13 2L3 14H12L11 22L21 10H12L13 2Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <span class="stat-value" id="avg-time">18秒</span>
+                        <span class="stat-label">平均每题</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grade-section">
+                <div class="grade-badge">
+                    <h3 id="grade-text" class="grade-title">优秀</h3>
+                    <div class="grade-stars">
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star filled">★</span>
+                        <span class="star">★</span>
+                    </div>
+                </div>
+                <p id="grade-description" class="grade-description">掌握程度很好，继续保持！</p>
+            </div>
+
+            <div class="detailed-results-section">
+                <div class="section-header">
+                    <h3>详细结果分析</h3>
+                    <div class="toggle-buttons">
+                        <button class="toggle-btn active" data-filter="all">全部</button>
+                        <button class="toggle-btn" data-filter="correct">正确</button>
+                        <button class="toggle-btn" data-filter="incorrect">错误</button>
+                    </div>
+                </div>
+                <div id="detailed-results" class="detailed-results">
+                    <!-- 详细结果将通过JavaScript动态生成 -->
+                </div>
+            </div>
+        </main>
+
+        <footer class="result-footer">
+            <div class="action-buttons">
+                <button id="restart-btn" class="action-button secondary">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M1 4V10H7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M23 20V14H17" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        <path d="M20.49 9A9 9 0 0 0 5.64 5.64L1 10M23 14L18.36 18.36A9 9 0 0 1 3.51 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    重新答题
+                </button>
+                
+                <button id="back-home-btn" class="action-button primary">
+                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M3 9L12 2L21 9V20A2 2 0 0 1 19 22H5A2 2 0 0 1 3 20V9Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                    返回首页
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-core.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/plugins/autoloader/prism-autoloader.min.js"></script>
+    <script src="assets/js/main.js?v=1.1"></script>
+    <script src="js/quiz-engine.js"></script>
+</body>
+</html>
