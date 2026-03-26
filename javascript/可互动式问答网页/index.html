@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript互动式问答学习系统</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 首页 -->
+    <div id="homePage" class="page active">
+        <header>
+            <h1>JavaScript问答学习</h1>
+            <p>基于2026 JavaScript完整学习文档</p>
+        </header>
+        
+        <main>
+            <section class="stages">
+                <div class="stage-grid">
+                    <div class="stage-card" data-stage="1">
+                        <h3>第一阶段</h3>
+                        <h4>JavaScript基础入门</h4>
+                        <p>初识JavaScript、变量与数据类型、运算符与流程控制</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="2">
+                        <h3>第二阶段</h3>
+                        <h4>核心概念掌握</h4>
+                        <p>函数、对象与数组、面向对象编程</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="3">
+                        <h3>第三阶段</h3>
+                        <h4>进阶特性学习</h4>
+                        <p>异步编程、模块化、错误处理与调试</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="4">
+                        <h3>第四阶段</h3>
+                        <h4>高级特性探索</h4>
+                        <p>正则表达式、元编程、TypedArray与二进制数据</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="5">
+                        <h3>第五阶段</h3>
+                        <h4>现代JavaScript应用</h4>
+                        <p>ECMAScript 2025特性、DOM操作、Web API与浏览器</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="6">
+                        <h3>第六阶段</h3>
+                        <h4>性能与架构设计</h4>
+                        <p>JavaScript引擎与性能、设计模式与架构、安全编程</p>
+                        <span class="question-count">50题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                    
+                    <div class="stage-card" data-stage="7">
+                        <h3>第七阶段</h3>
+                        <h4>面试实战演练</h4>
+                        <p>2025前端面试题全攻略</p>
+                        <span class="question-count">100题</span>
+                        <button class="start-btn">开始答题</button>
+                    </div>
+                </div>
+            </section>
+            
+
+        </main>
+    </div>
+    
+    <!-- 答题页面 -->
+    <div id="quizPage" class="page">
+        <header class="quiz-header">
+            <div class="header-left">
+                <button id="backBtn" class="back-button">返回首页</button>
+            </div>
+            <div class="header-center">
+                <h2 id="stageTitle">阶段标题</h2>
+                <div class="progress-info">
+                    <span id="questionProgress">已答: 0/50</span>
+                    <span id="accuracy">正确率: 0%</span>
+                </div>
+            </div>
+        </header>
+        
+        <main class="quiz-main">
+            <div class="question-container">
+                <div class="question-header">
+                    <span class="question-type" id="questionType">单选题</span>
+                    <span class="question-number" id="questionNumber">第 1 题</span>
+                </div>
+                
+                <div class="question-content">
+                    <h3 id="questionText">题目内容</h3>
+                    <div class="question-tags" id="questionTags">
+                        <!-- 动态生成标签 -->
+                    </div>
+                </div>
+                
+                <div class="options-container" id="optionsContainer">
+                    <!-- 动态生成选项 -->
+                </div>
+                
+                <div class="explanation-container" id="explanationContainer">
+                    <div class="explanation-header">
+                        <h4>题目解析</h4>
+                    </div>
+                    <div class="explanation-content">
+                        <div class="correct-answer">
+                            <h5>正确答案</h5>
+                            <p id="correctAnswer"></p>
+                            <p id="correctExplanation"></p>
+                        </div>
+                        <div class="wrong-answers">
+                            <h5>错误选项分析</h5>
+                            <div id="wrongExplanations"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button id="submitBtn" class="submit-button" disabled>提交答案</button>
+                    <button id="nextBtn" class="next-button hidden">下一题</button>
+                </div>
+            </div>
+        </main>
+    </div>
+    
+    <script src="questions.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>

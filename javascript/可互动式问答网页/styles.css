@@ -1,0 +1,486 @@
+/* 全局样式 - 白色简约主题 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #ffffff;
+    position: relative;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='300'%3E%3Ctext x='300' y='150' font-family='Microsoft YaHei, PingFang SC, sans-serif' font-size='24' fill='%23999999' fill-opacity='0.1' text-anchor='middle' transform='rotate(-45, 300, 150)'%3E高品质IT资源 / xy769003723321 / 小苏IT资源铺%3C/text%3E%3C/svg%3E");
+    background-repeat: repeat;
+    background-size: 600px 300px;
+}
+
+body > * {
+    position: relative;
+    z-index: 1;
+}
+
+/* 页面切换 */
+.page {
+    display: none;
+    min-height: 100vh;
+}
+
+.page.active {
+    display: block;
+}
+
+/* 首页样式 */
+#homePage header {
+    background-color: #ffffff;
+    padding: 50px 20px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+#homePage header h1 {
+    font-size: 2.2rem;
+    color: #222;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+#homePage header p {
+    font-size: 1rem;
+    color: #666;
+}
+
+/* 阶段卡片 */
+.stages {
+    padding: 50px 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.stages h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+    color: #222;
+    font-weight: 500;
+}
+
+.stage-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+    margin-bottom: 50px;
+}
+
+.stage-card {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 25px;
+    border: 1px solid #e0e0e0;
+    transition: all 0.2s ease;
+    cursor: pointer;
+    position: relative;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.stage-card:hover {
+    background-color: #fafafa;
+    border-color: #ccc;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.stage-card h3 {
+    font-size: 0.9rem;
+    color: #888;
+    margin-bottom: 8px;
+    font-weight: 400;
+}
+
+.stage-card h4 {
+    font-size: 1.3rem;
+    color: #222;
+    margin-bottom: 12px;
+    font-weight: 500;
+}
+
+.stage-card p {
+    color: #666;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    font-size: 0.9rem;
+}
+
+.stage-card .question-count {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background-color: #f0f0f0;
+    color: #666;
+    padding: 4px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+.stage-card .start-btn {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+    padding: 10px 24px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.stage-card .start-btn:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+/* 特性介绍 */
+.features {
+    background-color: #f8f8f8;
+    padding: 50px 20px;
+}
+
+.features h2 {
+    text-align: center;
+    font-size: 1.6rem;
+    margin-bottom: 40px;
+    color: #222;
+    font-weight: 500;
+}
+
+.feature-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.feature-item {
+    text-align: center;
+    padding: 20px;
+}
+
+.feature-item h3 {
+    font-size: 1.1rem;
+    color: #333;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.feature-item p {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* 答题页面样式 */
+.quiz-header {
+    background-color: #ffffff;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-left {
+    flex: 1;
+}
+
+.back-button {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+    padding: 8px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    font-size: 0.9rem;
+}
+
+.back-button:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.header-center {
+    flex: 2;
+    text-align: center;
+}
+
+.header-center h2 {
+    font-size: 1.2rem;
+    color: #222;
+    margin-bottom: 5px;
+    font-weight: 500;
+}
+
+.progress-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+/* 答题主体 */
+.quiz-main {
+    padding: 40px 20px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.question-container {
+    background-color: #ffffff;
+    border-radius: 8px;
+    padding: 30px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.question-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.question-type {
+    background-color: #000;
+    color: #fff;
+    padding: 4px 12px;
+    border-radius: 4px;
+    font-size: 0.85rem;
+}
+
+.question-number {
+    color: #888;
+    font-size: 0.85rem;
+}
+
+.question-content h3 {
+    font-size: 1.2rem;
+    color: #222;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+.question-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 25px;
+}
+
+.question-tag {
+    background-color: #f0f0f0;
+    color: #666;
+    padding: 3px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+}
+
+/* 选项样式 */
+.options-container {
+    margin-bottom: 30px;
+}
+
+.option {
+    background-color: #fafafa;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    padding: 15px 20px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+}
+
+.option:hover {
+    background-color: #f0f0f0;
+    border-color: #ccc;
+}
+
+.option.selected {
+    background-color: #e3f2fd;
+    border-color: #2196f3;
+}
+
+.option.correct {
+    background-color: #e8f5e9;
+    border-color: #4caf50;
+}
+
+.option.incorrect {
+    background-color: #ffebee;
+    border-color: #f44336;
+}
+
+.option input[type="radio"],
+.option input[type="checkbox"] {
+    margin-right: 12px;
+    accent-color: #333;
+}
+
+.option-text {
+    flex: 1;
+    color: #333;
+}
+
+/* 解析样式 */
+.explanation-container {
+    background-color: #f8f8f8;
+    border-radius: 6px;
+    padding: 20px;
+    margin-bottom: 30px;
+    display: none;
+    border: 1px solid #e0e0e0;
+}
+
+.explanation-container.show {
+    display: block;
+}
+
+.explanation-header h4 {
+    color: #222;
+    margin-bottom: 15px;
+    font-weight: 500;
+}
+
+.correct-answer {
+    margin-bottom: 20px;
+}
+
+.correct-answer h5 {
+    color: #2e7d32;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.correct-answer p {
+    color: #555;
+    line-height: 1.6;
+}
+
+.wrong-answers h5 {
+    color: #c62828;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.wrong-answer-item {
+    margin-bottom: 10px;
+    padding: 12px;
+    background-color: #fff;
+    border-radius: 4px;
+    border: 1px solid #e0e0e0;
+}
+
+.wrong-answer-item strong {
+    color: #333;
+}
+
+.wrong-answer-item p {
+    color: #666;
+    margin-top: 5px;
+}
+
+/* 按钮样式 */
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.submit-button,
+.next-button {
+    background-color: #000;
+    color: #fff;
+    border: 1px solid #000;
+    padding: 12px 36px;
+    border-radius: 4px;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.submit-button:hover:not(:disabled) {
+    background-color: #333;
+    border-color: #333;
+}
+
+.next-button:hover {
+    background-color: #333;
+    border-color: #333;
+}
+
+.submit-button:disabled {
+    background-color: #ccc;
+    color: #888;
+    border-color: #ccc;
+    cursor: not-allowed;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .quiz-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .header-center,
+    .header-left {
+        flex: none;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .progress-info {
+        justify-content: center;
+    }
+    
+    .stage-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .feature-list {
+        grid-template-columns: 1fr;
+    }
+    
+    .question-container {
+        padding: 20px;
+    }
+    
+    .action-buttons {
+        flex-direction: column;
+    }
+    
+    .submit-button,
+    .next-button {
+        width: 100%;
+    }
+}
